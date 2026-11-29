@@ -1,12 +1,12 @@
 <p align="center">
-  <a href="https://github.com/DanRobo76/VMC-HELTY-FLOW-MARKETPLACE">
+  <a href="https://github.com/DanRobo76/VMC-HELTY-FLOW-MASTER">
     <img src="immagini/README/passa_al_marketplace_it.webp" alt="Passa al Marketplace! VMC MASTER si installa e si aggiorna con un clic, direttamente da Home Assistant" width="100%">
   </a>
 </p>
 
 <p align="center">
   <strong>⚠️ La release 8.6.0 di questo repository è obsoleta e non viene più aggiornata.</strong><br>
-  La versione supportata è l'integrazione <strong>VMC MASTER</strong> del Marketplace di Home Assistant: <a href="https://github.com/DanRobo76/VMC-HELTY-FLOW-MARKETPLACE">github.com/DanRobo76/VMC-HELTY-FLOW-MARKETPLACE</a>.
+  La versione supportata è l'integrazione <strong>VMC MASTER</strong> del Marketplace di Home Assistant: <a href="https://github.com/DanRobo76/VMC-HELTY-FLOW-MASTER">github.com/DanRobo76/VMC-HELTY-FLOW-MASTER</a>.
 </p>
 
 <details>
@@ -28,7 +28,7 @@
 10. <sub>Riavviare Home Assistant: <strong>Impostazioni → Strumenti → Riavvia → Riavvia Home Assistant</strong>.</sub>
 11. <sub>Dopo il riavvio aprire <strong>Impostazioni → Dispositivi e servizi → Entità</strong> e cercare `vmc_`.</sub>
 12. <sub>Selezionare tutte le entità rimaste come «non più fornite» e rimuoverle.</sub>
-13. <sub>Installare l'integrazione seguendo il README del <a href="https://github.com/DanRobo76/VMC-HELTY-FLOW-MARKETPLACE">repository del Marketplace</a>.</sub>
+13. <sub>Installare l'integrazione seguendo il README del <a href="https://github.com/DanRobo76/VMC-HELTY-FLOW-MASTER">repository del Marketplace</a>.</sub>
 
 </details>
 
@@ -440,14 +440,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/DanRobo76/VMC-HELTY-FLOW-MARKETPLACE">
+  <a href="https://github.com/DanRobo76/VMC-HELTY-FLOW-MASTER">
     <img src="immagini/README/passa_al_marketplace_en.webp" alt="Switch to the Marketplace! Install and update VMC MASTER with one click, right from Home Assistant" width="100%">
   </a>
 </p>
 
 <p align="center">
   <strong>⚠️ Release 8.6.0 of this repository is obsolete and no longer updated.</strong><br>
-  The supported version is the <strong>VMC MASTER</strong> integration from the Home Assistant Marketplace: <a href="https://github.com/DanRobo76/VMC-HELTY-FLOW-MARKETPLACE">github.com/DanRobo76/VMC-HELTY-FLOW-MARKETPLACE</a>.
+  The supported version is the <strong>VMC MASTER</strong> integration from the Home Assistant Marketplace: <a href="https://github.com/DanRobo76/VMC-HELTY-FLOW-MASTER">github.com/DanRobo76/VMC-HELTY-FLOW-MASTER</a>.
 </p>
 
 <details>
@@ -469,7 +469,7 @@
 10. <sub>Restart Home Assistant: <strong>Settings → Developer tools → Restart → Restart Home Assistant</strong>.</sub>
 11. <sub>After the restart open <strong>Settings → Devices & services → Entities</strong> and search for `vmc_`.</sub>
 12. <sub>Select all entities left as «no longer provided» and remove them.</sub>
-13. <sub>Install the integration following the README of the <a href="https://github.com/DanRobo76/VMC-HELTY-FLOW-MARKETPLACE">Marketplace repository</a>.</sub>
+13. <sub>Install the integration following the README of the <a href="https://github.com/DanRobo76/VMC-HELTY-FLOW-MASTER">Marketplace repository</a>.</sub>
 
 </details>
 
